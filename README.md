@@ -28,6 +28,17 @@ Which categories generate contribution profit and where are returns a risk? The 
 
 [![Retail profitability dashboard preview](dashboard_preview.png)](https://github.com/vinayak-singh-data/retail-profitability-returns-excel)
 
+## Independent publishing business
+
+### 04 · [Vinayak Singh eBook Store | Publishing Catalog Analytics](https://github.com/vinayak-singh-data/publishing-catalog-analytics)
+**Public-data analytics · Python · SQLite · Catalog pricing and data quality**
+
+I publish eBooks independently. In this case study, a historical third-party public snapshot dated December 23, 2026 reports 109 tracked books, a $2.99 catalog median price, and 38 books observed on tracked lists. Ten rank-selected title rows are analyzed separately, preserving missing review data and overlapping category labels. The source is not official Amazon KDP reporting; the reported author storefront could not be directly verified on Amazon. No sales, royalties, current rankings or private account data are disclosed.
+
+[![Public publishing catalog analytical dashboard](public_catalog_snapshot.png)](https://github.com/vinayak-singh-data/publishing-catalog-analytics)
+
+[Reported Amazon author storefront](https://www.amazon.com/stores/author/B0H6J77TSG/allbooks) (third-party referenced; direct verification unavailable).
+
 ## Analytics toolkit
 
 | Area | Tools and methods |
@@ -43,4 +54,4 @@ Which categories generate contribution profit and where are returns a risk? The 
 
 My customer-support experience informs my interest in operations, service quality and actionable reporting. I am developing data-science skills alongside my analytics practice and am interested in entry-level analytics opportunities.
 
-> Portfolio exercises use synthetic educational datasets and AI-assisted materials, not actual customer or employer records. Findings are demonstrations, not client results or claimed employment achievements.
+> The first three portfolio exercises use synthetic educational datasets and AI-assisted materials, not actual customer or employer records. The publishing case uses historical third-party public catalog observations only. Findings are not client results, claimed employment achievements or official Amazon sales data.
